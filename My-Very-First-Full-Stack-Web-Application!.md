@@ -1,6 +1,6 @@
-#  Welcome to [Petbnb](https://airbnb4pets.herokuapp.com//), my first full-Stack web application!
+#  Welcome to [Petbnb](https://airbnb4pets.herokuapp.com//), my Airbnb inspired clone! 
 
-Petbnb
+
 
 ## Technologies
 - Backend: Node.js, Express
