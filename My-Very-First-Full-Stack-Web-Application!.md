@@ -1,4 +1,4 @@
-#  Welcome to [Petbnb](https://airbnb4pets.herokuapp.com//), my Airbnb inspired clone! 
+#  Welcome to [Petbnb](https://airbnb4pets.herokuapp.com//), an Airbnb clone, 
 
 
 
